@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>موقع كلمة السر</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #111;
+            color: white;
+        }
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+        }
+        #message {
+            margin-top: 20px;
+            font-size: 20px;
+            color: red;
+        }
+        #success {
+            display: none;
+            font-size: 24px;
+            color: #0f0;
+        }
+    </style>
+</head>
+<body>
+    <h1>أدخل كلمة السر</h1>
+    <input type="text" id="password" placeholder="اكتب كلمة السر">
+    <button onclick="checkPassword()">ادخل</button>
+
+    <div id="message"></div>
+    <div id="success">انت وسيم بلعيدي 😏</div>
+
+    <script>
+        function checkPassword() {
+            var pw = document.getElementById('password').value;
+            if(pw === "1432") {
+                document.getElementById('success').style.display = 'block';
+                document.getElementById('message').innerText = '';
+            } else {
+                document.getElementById('message').innerText = 'خطأ';
+                document.getElementById('success').style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
